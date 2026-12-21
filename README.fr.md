@@ -8,7 +8,8 @@
   <a href="README.es.md">Español</a> ·
   <a href="README.pt-BR.md">Português (Brasil)</a> ·
   <strong>Français</strong> ·
-  <a href="README.de.md">Deutsch</a>
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.ar.md">العربية</a>
 </p>
 
 **Plateforme open source d'orchestration multi-agents, avec maîtrise des coûts, sécurité et gouvernance intégrées.**
