@@ -2,6 +2,8 @@
 
 # Forge
 
+**English** · [简体中文](https://github.com/sekacorn/AgentForge/blob/main/README.zh-CN.md) · [日本語](https://github.com/sekacorn/AgentForge/blob/main/README.ja.md) · [한국어](https://github.com/sekacorn/AgentForge/blob/main/README.ko.md) · [Español](https://github.com/sekacorn/AgentForge/blob/main/README.es.md) · [Português (Brasil)](https://github.com/sekacorn/AgentForge/blob/main/README.pt-BR.md) · [Français](https://github.com/sekacorn/AgentForge/blob/main/README.fr.md) · [Deutsch](https://github.com/sekacorn/AgentForge/blob/main/README.de.md) · [العربية](https://github.com/sekacorn/AgentForge/blob/main/README.ar.md)
+
 ### The open-source multi-agent orchestration platform for teams that ship.
 
 **Build, run, optimize, and govern teams of AI agents for real business workflows —
